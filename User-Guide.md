@@ -2,7 +2,7 @@
 
 The main screen will show a list of running applications. The list is filtered and displays only regular applications as per Apple’s definition: “The application is an ordinary app that appears in the Dock and may have a user interface.”
 
-<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Screenshot.png" alt="Main screen of the application" width=60% height=60%/>
+<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Screenshot.png" alt="Main screen of the application" width=50% height=50%/>
 
 The list of applications is dynamically updated. When a new application is started, it is added to the list and when an application is closed, it is removed from the list.
 
@@ -10,7 +10,7 @@ Pressing the “Quit Running Apps” button will **inform** the applications f
 
 In case any of the applications that are being closed has a document open or some other work in progress - it will not be closed. The application will ask for open document(s) to be saved or discarded and then quit. Each application being closed will handle this process as per its own logic.
 
-<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/Closing%20Word.png" alt="An example with Microsoft Word" width=70% height=70%/>
+<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/Closing%20Word.png" alt="An example with Microsoft Word" width=80% height=80%/>
 
 The list allows applications to be selected. Selected applications will **not** be informed to quit when the button “Quit Running Apps” is pressed. This means that the **selected** applications will be left **running**.
 
