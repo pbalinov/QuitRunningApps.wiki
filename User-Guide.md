@@ -2,7 +2,7 @@ Main Screen
 
 The main screen will show a list of running applications. The list is filtered and displays only regular applications as per Apple’s definition: “The application is an ordinary app that appears in the Dock and may have a user interface.”
 
-Main screen of the application
+![Main screen of the application](https://github.com/pbalinov/QuitRunningApps/blob/466ad35e0bcf9e5ff8f5ccae2f3d20553b59df27/External%20Resources/Screenshots/QuitRunningApps%20Screenshot.png)
 
 The list of applications is dynamically updated. When a new application is started, it is added to the list and when an application is closed, it is removed from the list.
 
