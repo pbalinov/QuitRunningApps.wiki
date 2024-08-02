@@ -1,38 +1,38 @@
-Main Screen
+### Main Screen
 
 The main screen will show a list of running applications. The list is filtered and displays only regular applications as per Apple’s definition: “The application is an ordinary app that appears in the Dock and may have a user interface.”
 
-![Main screen of the application](https://github.com/pbalinov/QuitRunningApps/blob/1c5b18ebbf1c093f5105b06abfae8736825eda2c/External%20Resources/Screenshots/QuitRunningApps%20Screenshot.png)
+<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Screenshot.png" alt="Main screen of the application" width=40% height=40%/>
 
 The list of applications is dynamically updated. When a new application is started, it is added to the list and when an application is closed, it is removed from the list.
 
-Pressing the “Quit Running Apps” button will inform the applications from the list to quit normally.
+Pressing the “Quit Running Apps” button will **inform** the applications from the list to quit normally.
 
 In case any of the applications that are being closed has a document open or some other work in progress - it will not be closed. The application will ask for open document(s) to be saved or discarded and then quit. Each application being closed will handle this process as per its own logic.
 
-An example with Microsoft Word
+<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/Closing%20Word.png" alt="An example with Microsoft Word" width=60% height=60%/>
 
-The list allows applications to be selected. Selected applications will not be informed to quit when the button “Quit Running Apps” is pressed. This means that the selected applications will be left running.
+The list allows applications to be selected. Selected applications will **not** be informed to quit when the button “Quit Running Apps” is pressed. This means that the **selected** applications will be left **running**.
 
-Preferences
+### Preferences
 
-General
+**General**
 
 “Quit this app after all others.” 
 
-When selected QuitRunningApps application will quit after all other applications are informed to quit. It will not wait for them to actually quit.
+When selected QuitRunningApps application will **quit** after all other applications are informed to quit. It will **not wait** for them to actually quit.
 
 “Quit macOS Finder app also.”
 
 When selected the list of applications will contain also macOS Finder app. It will be closed together with the rest of the applications from the list.
 
-Updates
+**Updates**
 
 "Check for updates weekly."
 
 The application will automatically check each 7 days if a new version is available on the web site.
 
-Never Quit
+**Never Quit**
 
 Select up to 3 applications from the list of installed applications on your Mac. The selected applications will never be shown in the list on the main screen. They will never be quit by this application.
 
