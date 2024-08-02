@@ -36,9 +36,9 @@ The application will automatically check each 7 days if a new version is availab
 
 Select up to 3 applications from the list of installed applications on your Mac. The selected applications will never be shown in the list on the main screen. They will never be quit by this application.
 
-<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Preferences.png" alt="Preferences screen" width=60% height=60%/>
+<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Preferences.png" alt="Preferences screen" width=50% height=50%/>
 
-Updates
+**Updates**
 
 Application can check if a new version is pubslished on the web site. The functionality is accessible from the application main menu - "Check for Updates"
 
@@ -46,7 +46,7 @@ The result from the check will be shown on the main screen, informing the user 
 
 In case a new version is available, it can be downloaded from the application web site.
 
-Help
+### Help
 
 This User Guide can be opened from application “Help \ User Guide” menu.
 
