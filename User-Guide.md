@@ -38,7 +38,7 @@ Select up to 3 applications from the list of installed applications on your Mac.
 
 <img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Preferences.png" alt="Preferences screen" width=50% height=50%/>
 
-**Updates**
+### Updates
 
 Application can check if a new version is pubslished on the web site. The functionality is accessible from the application main menu - "Check for Updates"
 
