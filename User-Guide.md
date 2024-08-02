@@ -36,7 +36,7 @@ The application will automatically check each 7 days if a new version is availab
 
 Select up to 3 applications from the list of installed applications on your Mac. The selected applications will never be shown in the list on the main screen. They will never be quit by this application.
 
-Preferences screen
+<img src="https://github.com/pbalinov/QuitRunningApps/blob/main/External%20Resources/Screenshots/QuitRunningApps%20Preferences.png" alt="Preferences screen" width=60% height=60%/>
 
 Updates
 
