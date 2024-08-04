@@ -2,7 +2,7 @@ Application is compatible with macOS 12.3 and higher. 
 
 It is disrtributed in Universal macOS Binary format. It is running natively on both Apple silicon and Intel-based Mac computers.
 
-Current version is **1.0 (11)**.
+Current version is **1.0 (12)**.
 
 Download latest version from here: [Releases](https://github.com/pbalinov/QuitRunningApps/releases).
 
